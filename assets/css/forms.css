@@ -1,0 +1,95 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Form Container */
+form {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Form Title */
+h2, h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+/* Labels */
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #444;
+}
+
+/* Input Fields */
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form input[type="number"],
+form input[type="file"],
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Textarea */
+form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+/* Checkbox & Radio */
+form input[type="checkbox"],
+form input[type="radio"] {
+    margin-right: 6px;
+}
+
+/* Buttons */
+form button,
+form input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover,
+form input[type="submit"]:hover {
+    background: #0056b3;
+}
+
+/* File Upload */
+input[type="file"] {
+    padding: 5px;
+}
+
+/* Align inline checkbox/radio options */
+.checkbox-group,
+.radio-group {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
